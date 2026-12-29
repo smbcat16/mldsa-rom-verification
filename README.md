@@ -1,8 +1,6 @@
 # Kiểm chứng Độc lập Độ An toàn Cụ thể trong ROM và Lựa chọn Tham số cho ML-DSA (CRYSTALS-Dilithium)
 
-Kho mã nguồn này cung cấp chương trình kiểm chứng số học bằng thư viện chuẩn Python 3, kịch bản đối chứng độc lập trên PARI/GP và ba mô-đun chứng minh hình thức trên Lean 4 (Mathlib4) đi kèm công trình:
-
-> Nguyễn Ngọc Kiệt, Nguyễn Quang Quý, Phạm Bá Đức, *"Cấu trúc Đại số, Chứng minh Độ An toàn và Lựa chọn Tham số cho Lược đồ Chữ ký Số Dựa trên Lưới ML-DSA (CRYSTALS-Dilithium) trong Mô hình Tiên tri Ngẫu nhiên Cổ điển"*.
+Kho mã nguồn này cung cấp chương trình kiểm chứng số học bằng thư viện chuẩn Python 3, kịch bản đối chứng độc lập trên PARI/GP và ba mô-đun chứng minh hình thức trên Lean 4 (Mathlib4) đi kèm công trình.
 
 ## Cấu trúc Kho Mã Nguồn
 
