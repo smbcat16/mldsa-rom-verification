@@ -1,0 +1,32 @@
+name: Mathematical & Lean 4 Verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  arithmetic-verification:
+    name: Python 3 & PARI/GP Verification
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install PARI/GP
+        run: sudo apt-get update && sudo apt-get install -y pari-gp
+      - name: Run Python 3 parameter & ROM bound verification
+        run: python3 -u reproduce_results.py
+      - name: Run PARI/GP independent cross-check
+        run: gp -q verify_parigp.gp </dev/null
+
+  lean4-proofs:
+    name: Lean 4 (Mathlib4) Formal Proofs
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build-args: MathResearch
